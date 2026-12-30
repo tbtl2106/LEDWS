@@ -8,7 +8,7 @@ from firebase_admin import db
 import sys
  
 class ArduinoFirebaseBridge:
-    def __init__(self, serial_port='COM10', baud_rate=9600, firebase_cred_path='REDACTED', database_url='REDACTED'):
+    def __init__(self, serial_port='', baud_rate=9600, firebase_cred_path='', database_url=''):
         try:
             # Initialize Firebase with error handling
             cred = credentials.Certificate(firebase_cred_path)
@@ -111,10 +111,10 @@ class ArduinoFirebaseBridge:
 if __name__ == "__main__":
     # Configuration
     CONFIG = {
-        'serial_port': 'COM10',
+        'serial_port': '',
         'baud_rate': 9600,
-        'firebase_cred_path': 'REDACTED',
-        'database_url': 'REDACTED'
+        'firebase_cred_path': '',
+        'database_url': ''
     }
     
     try:
