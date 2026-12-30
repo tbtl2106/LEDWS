@@ -11,14 +11,14 @@
 #include "addons/RTDBHelper.h"
 
 // WiFi Configuration
-#define WIFI_SSID "REDACTED"
-#define WIFI_PASSWORD "REDACTED"
+#define WIFI_SSID ""
+#define WIFI_PASSWORD ""
 
 // Firebase Configuration
-#define API_KEY "REDACTED"
-#define DATABASE_URL "REDACTED"
-#define USER_EMAIL "REDACTED"
-#define USER_PASSWORD "REDACTED"
+#define API_KEY ""
+#define DATABASE_URL ""
+#define USER_EMAIL ""
+#define USER_PASSWORD ""
 
 // Piezo Buzzer Pin
 #define BUZZER_PIN 18  // Change this to the GPIO pin connected to your piezo buzzer
